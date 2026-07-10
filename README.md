@@ -17,5 +17,6 @@
 cmd 관리자모드
 
 cd "C:\Users\Jay Park\AppData\Local\Programs\Python\Python314"
+
 python -m PyInstaller -F -w gun_game.py
 
